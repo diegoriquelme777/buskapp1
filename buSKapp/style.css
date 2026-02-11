@@ -1,0 +1,212 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #f2f2f2;
+}
+
+/* APP */
+.app {
+  max-width: 420px;
+  margin: auto;
+  background: #ffffff;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(135deg, #1E7F5C, #2ECC71);
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+.header span {
+  color: #FFD166;
+}
+
+/* HOME */
+.home {
+  padding: 25px;
+  text-align: center;
+}
+
+.home h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.home p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* BUTTONS */
+.btn-primary {
+  background: #1E7F5C;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: #FFD166;
+  color: #333;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+/* CATEGORIES */
+.categories {
+  padding: 20px;
+}
+
+.categories h3 {
+  margin-bottom: 15px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.category-card {
+  background: #f7f7f7;
+  border-radius: 15px;
+  padding: 15px 5px;
+  text-align: center;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.category-card span {
+  display: block;
+  font-size: 0.8rem;
+  margin-top: 5px;
+}
+
+/* FEATURED */
+.featured {
+  padding: 20px;
+}
+
+.store-card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.store-card h4 {
+  margin-bottom: 5px;
+}
+
+.store-card p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.store-card button {
+  background: #2ECC71;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+.promoted {
+  border: 2px solid #FFD166;
+}
+
+/* PROMO */
+.promo {
+  background: #1E7F5C;
+  color: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 25px 25px 0 0;
+}
+
+.promo p {
+  margin: 10px 0 15px;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 0;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.1);
+}
+
+.navbar span {
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+/* SCREENS */
+.screen {
+  display: none;
+  padding: 20px;
+}
+
+.screen.active {
+  display: block;
+}
+
+/* SELECT */
+select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.link {
+  color: #1E7F5C;
+  margin-top: 10px;
+  text-align: center;
+  cursor: pointer;
+}
+.admin-card {
+  background: #f7f7f7;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.admin-card button {
+  margin-top: 8px;
+  background: #1E7F5C;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+}

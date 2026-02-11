@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>buSKapp</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1>bu<span>SK</span>app</h1>
+  </header>
+
+  <!-- HOME -->
+  <section class="screen active" id="home">
+    <div class="home">
+      <h2>Buscar locales cercanos</h2>
+      <p>Todo lo que necesitas, cerca de ti</p>
+      <button class="btn-primary" onclick="goTo('location')">🔍 Buscar ahora</button>
+    </div>
+  </section>
+
+  <!-- UBICACIÓN / FILTROS -->
+  <section class="screen" id="location">
+    <h2>Selecciona tu ubicación</h2>
+
+    <select id="comuna">
+      <option value="">Selecciona comuna</option>
+      <option value="Santiago">Santiago</option>
+      <option value="Providencia">Providencia</option>
+      <option value="Maipú">Maipú</option>
+    </select>
+
+    <select id="radius">
+      <option value="">Radio de búsqueda</option>
+      <option value="1">1 km</option>
+      <option value="3">3 km</option>
+      <option value="5">5 km</option>
+    </select>
+
+    <button class="btn-primary" onclick="goTo('categories')">Continuar</button>
+  </section>
+
+  <!-- CATEGORÍAS -->
+  <section class="screen" id="categories">
+    <h2>Categorías</h2>
+
+    <div class="category-grid">
+      <div class="category-card" onclick="selectCategory('Minimarket')">🟩 Minimarket</div>
+      <div class="category-card" onclick="selectCategory('Botillería')">🍺 Botillería</div>
+      <div class="category-card" onclick="selectCategory('Verdulería')">🥬 Verdulería</div>
+      <div class="category-card" onclick="selectCategory('Panadería')">🍞 Panadería</div>
+    </div>
+  </section>
+
+  <!-- RESULTADOS -->
+  <section class="screen" id="results">
+    <h2>Locales cercanos</h2>
+    <div id="resultsList"></div>
+    <br>
+    <button onclick="goTo('categories')">⬅ Volver</button>
+  </section>
+<!-- LOGIN -->
+<section class="screen" id="login">
+  <h2>Iniciar sesión</h2>
+
+  <input type="text" id="loginUser" placeholder="Usuario">
+  <input type="password" id="loginPass" placeholder="Contraseña">
+
+  <button class="btn-primary" onclick="login()">Entrar</button>
+  <p onclick="goTo('register')" class="link">Crear cuenta</p>
+</section>
+
+<!-- REGISTRO -->
+<section class="screen" id="register">
+  <h2>Crear cuenta</h2>
+
+  <input type="text" id="regUser" placeholder="Usuario">
+  <input type="password" id="regPass" placeholder="Contraseña">
+
+  <select id="regRole">
+    <option value="usuario">Usuario</option>
+    <option value="colaborador">Colaborador de tienda</option>
+  </select>
+
+  <select id="regPlan">
+    <option value="gratis">Gratis</option>
+    <option value="pro">Pro</option>
+    <option value="premium">Premium</option>
+  </select>
+
+  <button class="btn-primary" onclick="register()">Registrarse</button>
+  <p onclick="goTo('login')" class="link">Ya tengo cuenta</p>
+</section>
+
+<!-- PERFIL -->
+<section class="screen" id="profile">
+  <h2>Mi perfil</h2>
+
+  <p><strong>Usuario:</strong> <span id="pUser"></span></p>
+  <p><strong>Rol:</strong> <span id="pRole"></span></p>
+  <p><strong>Membresía:</strong> <span id="pPlan"></span></p>
+
+  <button class="btn-secondary" onclick="logout()">Cerrar sesión</button>
+</section>
+
+<!-- PANEL ADMIN -->
+<section class="screen" id="admin">
+  <h2>Panel Admin</h2>
+
+  <h3>Usuarios</h3>
+  <div id="adminUsers"></div>
+
+  <h3>Locales</h3>
+  <div id="adminStores"></div>
+
+  <button class="btn-secondary" onclick="goTo('home')">Salir</button>
+</section>
+
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <span onclick="goTo('home')">🏠</span>
+    <span onclick="goTo('categories')">🔍</span>
+    <span onclick="goTo('results')">⭐</span>
+    <span onclick="openProfile()">👤</span>
+
+  </nav>
+
+</div>
+
+<script src="data.js"></script>
+<script src="auth.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
